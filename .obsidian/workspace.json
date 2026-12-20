@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "67de8736d68f9577",
+        "id": "4e36ee58a457074f",
         "type": "tabs",
         "children": [
           {
-            "id": "c6885abe44bf47e8",
+            "id": "e1db044626d9d48e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "tags/Linux.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Linux"
             }
           }
         ]
@@ -178,20 +182,27 @@
       "daily-notes:Abrir a nota de hoje": false,
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
-      "bases:Criar nova base": false
+      "bases:Criar nova base": false,
+      "obsidian-git:Open Git source control": false,
+      "omnisearch:Omnisearch": false
     }
   },
   "active": "979b031566036a68",
   "lastOpenFiles": [
+    "tags/Malware.md",
+    "tags/Para consultar.md",
+    "tags/Sistema de Arquivos.md",
+    "tags/Linux.md",
+    "Anotações/Cibersegurança/O que é um malware fileless?.md",
+    "Anotações/Cibersegurança/Mapa do sistema de arquivos.md",
+    "Anotações/Cibersegurança/Arquivos de Histórico.md",
+    "OS.md",
+    "tags/OS.md",
     "Anotações/Reconhecimento de Padrões/Estudo para a Prova.md",
     "Anotações/Reconhecimento de Padrões",
     "Anotações/Cibersegurança",
-    "tags/Linux.md",
-    "Anotações/Cibersegurança/Mapa do sistema de arquivos.md",
     "Sem título.canvas",
     "Anotações",
-    "tags/Para consultar.md",
-    "tags/OS.md",
     "crie um link.md",
     "tags",
     "Bem-vindo.md"

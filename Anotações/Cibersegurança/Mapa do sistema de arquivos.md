@@ -1,4 +1,4 @@
-Tags: [[Linux]], [[OS]], [[Para consultar]]
+Tags: [[Linux]] | [[Malware]] | [[Para consultar]]
 
 Diretórios do linux que importam:
 
