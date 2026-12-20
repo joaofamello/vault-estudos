@@ -2,5 +2,7 @@
   "dataview",
   "obsidian-git",
   "obsidian-outliner",
-  "omnisearch"
+  "omnisearch",
+  "obsidian-icon-folder",
+  "colored-tags-wrangler"
 ]
